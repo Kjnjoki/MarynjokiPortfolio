@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mary Njoki Portfolio</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Inter Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #121212; /* Dark background */
+            color: #e0e0e0; /* Light gray text */
+        }
+        /* Custom scroll behavior for smooth scrolling */
+        html {
+            scroll-behavior: smooth;
+        }
+        /* Custom styles for sections */
+        .section-container {
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+    </style>
+</head>
+<body class="antialiased">
+
+    <!-- Header & Navigation -->
+    <header class="fixed top-0 left-0 w-full bg-slate-900 bg-opacity-70 backdrop-blur-md z-50 shadow-lg">
+        <nav class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <a href="#" class="text-2xl font-bold text-teal-400 hover:text-teal-300 transition-colors">My Portfolio</a>
+            <div class="flex space-x-6">
+                <a href="#about" class="text-lg font-medium text-gray-300 hover:text-teal-400 transition-colors">About</a>
+                <a href="#skills" class="text-lg font-medium text-gray-300 hover:text-teal-400 transition-colors">Skills</a>
+                <a href="#education" class="text-lg font-medium text-gray-300 hover:text-teal-400 transition-colors">Education</a>
+                <a href="#projects" class="text-lg font-medium text-gray-300 hover:text-teal-400 transition-colors">Projects</a>
+                <a href="#contact" class="text-lg font-medium text-gray-300 hover:text-teal-400 transition-colors">Contact</a>
+            </div>
+        </nav>
+    </header>
+
+    <main class="pt-20">
+        <!-- About Section -->
+        <section id="about" class="section-container container mx-auto px-6 py-12">
+            <div class="max-w-4xl mx-auto text-center">
+                <h1 class="text-5xl md:text-6xl font-extrabold text-white leading-tight">
+                    Hello, I'm <span class="text-teal-400">Mary Njoki</span>
+                </h1>
+                <p class="mt-6 text-xl md:text-2xl text-gray-400 max-w-2xl mx-auto">
+                    A Biology undergraduate and passionate future techie, looking forward to leveraging software engineering skills in the biological field solve real-world problems.
+                </p>
+                <div class="mt-8 flex justify-center space-x-4">
+                    <a href="#contact" class="bg-teal-500 hover:bg-teal-600 text-white font-bold py-3 px-6 rounded-full transition-colors transform hover:scale-105">Get in Touch</a>
+                    <a href="#" class="bg-gray-700 hover:bg-gray-600 text-white font-bold py-3 px-6 rounded-full transition-colors transform hover:scale-105">View Projects</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Programming Languages & Interests Section -->
+        <section id="skills" class="section-container container mx-auto px-6 py-12">
+            <div class="grid md:grid-cols-2 gap-12">
+                <!-- Programming Languages -->
+                <div class="p-8 bg-slate-800 rounded-2xl shadow-xl border border-slate-700">
+                    <h2 class="text-4xl font-bold text-white mb-6 text-center">Programming Languages</h2>
+                    <div class="grid grid-cols-2 sm:grid-cols-3 gap-6 text-center">
+                        <div class="bg-slate-700 p-4 rounded-xl transform hover:scale-105 transition-transform duration-300">
+                            <p class="text-lg font-semibold text-teal-300">JavaScript</p>
+                        </div>
+                        <div class="bg-slate-700 p-4 rounded-xl transform hover:scale-105 transition-transform duration-300">
+                            <p class="text-lg font-semibold text-teal-300">Python</p>
+                        </div>
+                        <div class="bg-slate-700 p-4 rounded-xl transform hover:scale-105 transition-transform duration-300">
+                            <p class="text-lg font-semibold text-teal-300">Java</p>
+                        </div>
+                        <div class="bg-slate-700 p-4 rounded-xl transform hover:scale-105 transition-transform duration-300">
+                            <p class="text-lg font-semibold text-teal-300">SQL</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Professional Interests -->
+                <div class="p-8 bg-slate-800 rounded-2xl shadow-xl border border-slate-700">
+                    <h2 class="text-4xl font-bold text-white mb-6 text-center">Interests</h2>
+                    <ul class="space-y-4 text-center text-lg text-gray-400">
+                        <li class="bg-slate-700 p-4 rounded-xl transform hover:scale-105 transition-transform duration-300">
+                            Bioinformatics
+                        </li>
+                        <li class="bg-slate-700 p-4 rounded-xl transform hover:scale-105 transition-transform duration-300">
+                            Full-Stack Development
+                        </li>
+                        <li class="bg-slate-700 p-4 rounded-xl transform hover:scale-105 transition-transform duration-300">
+                            Data Science and Analytics
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Educational Background -->
+        <section id="education" class="section-container container mx-auto px-6 py-12">
+            <div class="max-w-4xl mx-auto p-8 bg-slate-800 rounded-2xl shadow-xl border border-slate-700">
+                <h2 class="text-4xl font-bold text-white mb-6 text-center">Educational Background</h2>
+                <div class="space-y-6">
+                    <div class="bg-slate-700 p-6 rounded-xl">
+                        <h3 class="text-2xl font-semibold text-teal-300">Bachelor of Science in Applied Biology</h3>
+                        <p class="text-gray-400">Jomo Kenyatta University of Agriculture and Technology | 2023 - 2027</p>
+                        <p class="mt-2 text-gray-400">
+                            Studying core principles of Applied Biology, including genetics, animal physiology, biostatistics and bioinformatics.
+                        </p>
+                    </div>
+                    <div class="text-center mt-8">
+                        <a href="https://www.canva.com/design/DAGu6cJGR5I/nrUW11Pu5HLod9_s30xyag/edit?utm_content=DAGu6cJGR5I&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton" class="inline-block bg-teal-500 hover:bg-teal-600 text-white font-bold py-3 px-6 rounded-full transition-colors transform hover:scale-105">
+                            Download My CV
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="section-container container mx-auto px-6 py-12">
+            <div class="text-center mb-12">
+                <h2 class="text-4xl font-bold text-white">My Projects</h2>
+                <p class="text-gray-400 mt-4 max-w-2xl mx-auto">
+                    Below are some project ideas that combine my applied biology knowledge with software engineering.
+                </p>
+            </div>
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Project Idea 1: DNA Sequence Analyzer -->
+                <div class="bg-slate-800 p-8 rounded-2xl shadow-xl border border-slate-700 transform hover:scale-105 transition-transform duration-300">
+                    <h3 class="text-2xl font-semibold text-teal-300 mb-2">DNA Sequence Analyzer</h3>
+                    <p class="text-gray-400 mb-4">
+                        A web application that takes a DNA sequence as input and performs analysis, such as calculating base pair counts, identifying open reading frames, or visualizing gene patterns.
+                    </p>
+                    <a href="#" class="text-teal-400 hover:text-teal-300 font-medium">View Project →</a>
+                </div>
+                <!-- Project Idea 2: Species Identification App -->
+                <div class="bg-slate-800 p-8 rounded-2xl shadow-xl border border-slate-700 transform hover:scale-105 transition-transform duration-300">
+                    <h3 class="text-2xl font-semibold text-teal-300 mb-2">Species Identification App</h3>
+                    <p class="text-gray-400 mb-4">
+                        A mobile or web application that allows users to identify plant or animal species by uploading a picture or providing a short description. This could use a machine learning model or a simple database lookup.
+                    </p>
+                    <a href="#" class="text-teal-400 hover:text-teal-300 font-medium">View Project →</a>
+                </div>
+                <!-- Project Idea 3: Population Dynamics Simulator -->
+                <div class="bg-slate-800 p-8 rounded-2xl shadow-xl border border-slate-700 transform hover:scale-105 transition-transform duration-300">
+                    <h3 class="text-2xl font-semibold text-teal-300 mb-2">Population Dynamics Simulator</h3>
+                    <p class="text-gray-400 mb-4">
+                        A desktop or web application built with a language like Python that simulates and visualizes population growth models (e.g., predator-prey dynamics) based on user-defined parameters.
+                    </p>
+                    <a href="#" class="text-teal-400 hover:text-teal-300 font-medium">View Project →</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Form Section -->
+        <section id="contact" class="section-container container mx-auto px-6 py-12">
+            <div class="max-w-2xl mx-auto p-8 bg-slate-800 rounded-2xl shadow-xl border border-slate-700">
+                <h2 class="text-4xl font-bold text-white mb-6 text-center">Get in Touch</h2>
